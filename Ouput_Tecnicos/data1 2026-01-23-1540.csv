@@ -1,0 +1,4 @@
+,#,Repairer,Defect Stage,Repair Q'ty,Test Q'ty,Pass Q'ty,Fail Q'ty,Test Success Rate,Repair Success Rate
+0,1,ML25030047.RAFAEL JUAREZ JUAREZ,NH.Flash,1,0,0,0,0.0000%,0.0000%
+1,2,ML25080231.LUIS GOMES,NH.Flash,1,1,0,1,0.0000%,0.0000%
+2,TOTAL,,,2,1,0,1,0.0000%,0.0000%
