@@ -50,7 +50,7 @@ use_get_method=True
 
 # Setup WebDriver and log in into MIC 
 def login_page(ml,psw):
-    url = "https://mic-556.wmx.wistron/Portal/Login.aspx"
+    url = ""
     global use_get_method
 
     if use_get_method:
@@ -132,7 +132,7 @@ def GetLineOuput(opcion):
     # Extract table information and turn into dataframe
     #table_html = table.get_attribute("outerHTML")
     #df = pd.read_html(table_html, flavor="lxml",header=0)[0]
-    #df.to_csv(f"C:/Users/ML25100198/OneDrive - Wistron Corporation/Documents/Python/Ouput_Tecnicos/data{opcion} {fecha}.csv")
+   
     
 
 
